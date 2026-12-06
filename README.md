@@ -17,12 +17,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0225-implement-stack-using-queues](https://github.com/indrish19/Java-Dsa-Leetcode/tree/master/0225-implement-stack-using-queues) |
 | [0239-sliding-window-maximum](https://github.com/indrish19/Java-Dsa-Leetcode/tree/master/0239-sliding-window-maximum) |
 | [0933-number-of-recent-calls](https://github.com/indrish19/Java-Dsa-Leetcode/tree/master/0933-number-of-recent-calls) |
+| [1696-jump-game-vi](https://github.com/indrish19/Java-Dsa-Leetcode/tree/master/1696-jump-game-vi) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/indrish19/Java-Dsa-Leetcode/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [2073-time-needed-to-buy-tickets](https://github.com/indrish19/Java-Dsa-Leetcode/tree/master/2073-time-needed-to-buy-tickets) |
 ## Array
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/indrish19/Java-Dsa-Leetcode/tree/master/0239-sliding-window-maximum) |
+| [1696-jump-game-vi](https://github.com/indrish19/Java-Dsa-Leetcode/tree/master/1696-jump-game-vi) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/indrish19/Java-Dsa-Leetcode/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [2073-time-needed-to-buy-tickets](https://github.com/indrish19/Java-Dsa-Leetcode/tree/master/2073-time-needed-to-buy-tickets) |
 ## Simulation
@@ -42,12 +44,18 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/indrish19/Java-Dsa-Leetcode/tree/master/0239-sliding-window-maximum) |
+| [1696-jump-game-vi](https://github.com/indrish19/Java-Dsa-Leetcode/tree/master/1696-jump-game-vi) |
 ## Monotonic Queue
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/indrish19/Java-Dsa-Leetcode/tree/master/0239-sliding-window-maximum) |
+| [1696-jump-game-vi](https://github.com/indrish19/Java-Dsa-Leetcode/tree/master/1696-jump-game-vi) |
 ## Range Minimum/Maximum Query
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/indrish19/Java-Dsa-Leetcode/tree/master/0239-sliding-window-maximum) |
+## Dynamic Programming
+|  |
+| ------- |
+| [1696-jump-game-vi](https://github.com/indrish19/Java-Dsa-Leetcode/tree/master/1696-jump-game-vi) |
 <!---LeetCode Topics End-->
