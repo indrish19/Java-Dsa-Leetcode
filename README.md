@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0164-maximum-gap](https://github.com/indrish19/Java-Dsa-Leetcode/tree/master/0164-maximum-gap) |
 | [0239-sliding-window-maximum](https://github.com/indrish19/Java-Dsa-Leetcode/tree/master/0239-sliding-window-maximum) |
+| [0268-missing-number](https://github.com/indrish19/Java-Dsa-Leetcode/tree/master/0268-missing-number) |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/indrish19/Java-Dsa-Leetcode/tree/master/0315-count-of-smaller-numbers-after-self) |
 | [0493-reverse-pairs](https://github.com/indrish19/Java-Dsa-Leetcode/tree/master/0493-reverse-pairs) |
 | [1696-jump-game-vi](https://github.com/indrish19/Java-Dsa-Leetcode/tree/master/1696-jump-game-vi) |
@@ -86,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/indrish19/Java-Dsa-Leetcode/tree/master/0268-missing-number) |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/indrish19/Java-Dsa-Leetcode/tree/master/0315-count-of-smaller-numbers-after-self) |
 | [0493-reverse-pairs](https://github.com/indrish19/Java-Dsa-Leetcode/tree/master/0493-reverse-pairs) |
 ## Divide and Conquer
@@ -130,6 +132,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0164-maximum-gap](https://github.com/indrish19/Java-Dsa-Leetcode/tree/master/0164-maximum-gap) |
+| [0268-missing-number](https://github.com/indrish19/Java-Dsa-Leetcode/tree/master/0268-missing-number) |
 ## Bucket Sort
 |  |
 | ------- |
@@ -142,4 +145,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0164-maximum-gap](https://github.com/indrish19/Java-Dsa-Leetcode/tree/master/0164-maximum-gap) |
+## Hash Table
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/indrish19/Java-Dsa-Leetcode/tree/master/0268-missing-number) |
+## Math
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/indrish19/Java-Dsa-Leetcode/tree/master/0268-missing-number) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/indrish19/Java-Dsa-Leetcode/tree/master/0268-missing-number) |
 <!---LeetCode Topics End-->
