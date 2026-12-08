@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0164-maximum-gap](https://github.com/indrish19/Java-Dsa-Leetcode/tree/master/0164-maximum-gap) |
 | [0239-sliding-window-maximum](https://github.com/indrish19/Java-Dsa-Leetcode/tree/master/0239-sliding-window-maximum) |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/indrish19/Java-Dsa-Leetcode/tree/master/0315-count-of-smaller-numbers-after-self) |
 | [0493-reverse-pairs](https://github.com/indrish19/Java-Dsa-Leetcode/tree/master/0493-reverse-pairs) |
@@ -125,4 +126,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/indrish19/Java-Dsa-Leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+## Sorting
+|  |
+| ------- |
+| [0164-maximum-gap](https://github.com/indrish19/Java-Dsa-Leetcode/tree/master/0164-maximum-gap) |
+## Bucket Sort
+|  |
+| ------- |
+| [0164-maximum-gap](https://github.com/indrish19/Java-Dsa-Leetcode/tree/master/0164-maximum-gap) |
+## Radix Sort
+|  |
+| ------- |
+| [0164-maximum-gap](https://github.com/indrish19/Java-Dsa-Leetcode/tree/master/0164-maximum-gap) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [0164-maximum-gap](https://github.com/indrish19/Java-Dsa-Leetcode/tree/master/0164-maximum-gap) |
 <!---LeetCode Topics End-->
