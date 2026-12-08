@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0164-maximum-gap](https://github.com/indrish19/Java-Dsa-Leetcode/tree/master/0164-maximum-gap) |
 | [0239-sliding-window-maximum](https://github.com/indrish19/Java-Dsa-Leetcode/tree/master/0239-sliding-window-maximum) |
 | [0268-missing-number](https://github.com/indrish19/Java-Dsa-Leetcode/tree/master/0268-missing-number) |
+| [0287-find-the-duplicate-number](https://github.com/indrish19/Java-Dsa-Leetcode/tree/master/0287-find-the-duplicate-number) |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/indrish19/Java-Dsa-Leetcode/tree/master/0315-count-of-smaller-numbers-after-self) |
 | [0493-reverse-pairs](https://github.com/indrish19/Java-Dsa-Leetcode/tree/master/0493-reverse-pairs) |
 | [1696-jump-game-vi](https://github.com/indrish19/Java-Dsa-Leetcode/tree/master/1696-jump-game-vi) |
@@ -88,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/indrish19/Java-Dsa-Leetcode/tree/master/0268-missing-number) |
+| [0287-find-the-duplicate-number](https://github.com/indrish19/Java-Dsa-Leetcode/tree/master/0287-find-the-duplicate-number) |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/indrish19/Java-Dsa-Leetcode/tree/master/0315-count-of-smaller-numbers-after-self) |
 | [0493-reverse-pairs](https://github.com/indrish19/Java-Dsa-Leetcode/tree/master/0493-reverse-pairs) |
 ## Divide and Conquer
@@ -145,6 +147,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0164-maximum-gap](https://github.com/indrish19/Java-Dsa-Leetcode/tree/master/0164-maximum-gap) |
+| [0287-find-the-duplicate-number](https://github.com/indrish19/Java-Dsa-Leetcode/tree/master/0287-find-the-duplicate-number) |
 ## Hash Table
 |  |
 | ------- |
@@ -157,4 +160,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/indrish19/Java-Dsa-Leetcode/tree/master/0268-missing-number) |
+| [0287-find-the-duplicate-number](https://github.com/indrish19/Java-Dsa-Leetcode/tree/master/0287-find-the-duplicate-number) |
+## Two Pointers
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/indrish19/Java-Dsa-Leetcode/tree/master/0287-find-the-duplicate-number) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/indrish19/Java-Dsa-Leetcode/tree/master/0287-find-the-duplicate-number) |
 <!---LeetCode Topics End-->
