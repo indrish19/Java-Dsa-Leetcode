@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0493-reverse-pairs](https://github.com/indrish19/Java-Dsa-Leetcode/tree/master/0493-reverse-pairs) |
 | [1696-jump-game-vi](https://github.com/indrish19/Java-Dsa-Leetcode/tree/master/1696-jump-game-vi) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/indrish19/Java-Dsa-Leetcode/tree/master/1700-number-of-students-unable-to-eat-lunch) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/indrish19/Java-Dsa-Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2073-time-needed-to-buy-tickets](https://github.com/indrish19/Java-Dsa-Leetcode/tree/master/2073-time-needed-to-buy-tickets) |
 | [2097-valid-arrangement-of-pairs](https://github.com/indrish19/Java-Dsa-Leetcode/tree/master/2097-valid-arrangement-of-pairs) |
 ## Simulation
@@ -129,6 +130,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/indrish19/Java-Dsa-Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/indrish19/Java-Dsa-Leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Greedy
 |  |
@@ -156,6 +158,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/indrish19/Java-Dsa-Leetcode/tree/master/0268-missing-number) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/indrish19/Java-Dsa-Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Math
 |  |
 | ------- |
@@ -195,4 +198,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/indrish19/Java-Dsa-Leetcode/tree/master/0094-binary-tree-inorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/indrish19/Java-Dsa-Leetcode/tree/master/0145-binary-tree-postorder-traversal) |
+## Counting
+|  |
+| ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/indrish19/Java-Dsa-Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 <!---LeetCode Topics End-->
